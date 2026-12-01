@@ -1,16 +1,369 @@
 {
- "generated": "2026-11-30T11:13+08:00",
+ "generated": "2026-12-01T18:30+08:00",
  "model": "power-rating+pitcher-v2",
  "nba": [
   {
-   "id": "401910059",
-   "state": "in",
-   "date": "2026-11-30",
-   "start": "2026-11-30T01:30Z",
+   "id": "401910068",
+   "state": "pre",
+   "date": "2026-12-02",
+   "start": "2026-12-02T00:00Z",
+   "away": {
+    "abbr": "IND",
+    "nick": "Pacers",
+    "name": "Indiana Pacers",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "CLE",
+    "nick": "Cavaliers",
+    "name": "Cleveland Cavaliers",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": -4.3,
+     "pf": 110.85,
+     "pa": 115.1,
+     "gp": 1,
+     "w": 6,
+     "l": 14
+    },
+    "h": {
+     "margin": 0.1,
+     "pf": 117.45,
+     "pa": 117.35,
+     "gp": 1,
+     "w": 9,
+     "l": 11
+    }
+   },
+   "inj": {
+    "IND": [],
+    "CLE": []
+   },
+   "_odds": {
+    "home": 0.5815835296527706,
+    "away": 0.41841647034722945
+   },
+   "market": {
+    "spreadHome": -3.0,
+    "total": 238.5,
+    "book": "Pinnacle"
+   },
+   "pre": {
+    "pHome": 0.5858,
+    "predMargin": 2.602,
+    "pickSU": "home",
+    "blended": true,
+    "edge": 0.0043,
+    "edgeSide": "home",
+    "isValue": false,
+    "spreadHome": -3.0,
+    "atsLean": "away"
+   }
+  },
+  {
+   "id": "401910069",
+   "state": "pre",
+   "date": "2026-12-02",
+   "start": "2026-12-02T00:00Z",
+   "away": {
+    "abbr": "MEM",
+    "nick": "Grizzlies",
+    "name": "Memphis Grizzlies",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "PHI",
+    "nick": "76ers",
+    "name": "Philadelphia 76ers",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": 8.4,
+     "pf": 118.57,
+     "pa": 110.24,
+     "gp": 1,
+     "w": 15,
+     "l": 6
+    },
+    "h": {
+     "margin": 1.2,
+     "pf": 113.81,
+     "pa": 112.57,
+     "gp": 1,
+     "w": 16,
+     "l": 5
+    }
+   },
+   "inj": {
+    "MEM": [],
+    "PHI": []
+   },
+   "_odds": {
+    "home": 0.6534313257611912,
+    "away": 0.3465686742388088
+   },
+   "market": {
+    "spreadHome": -5.0,
+    "total": 226.5,
+    "book": "Pinnacle"
+   },
+   "pre": {
+    "pHome": 0.6325,
+    "predMargin": 4.062,
+    "pickSU": "home",
+    "blended": true,
+    "edge": 0.0209,
+    "edgeSide": "away",
+    "isValue": false,
+    "spreadHome": -5.0,
+    "atsLean": "away"
+   }
+  },
+  {
+   "id": "401910070",
+   "state": "pre",
+   "date": "2026-12-02",
+   "start": "2026-12-02T00:30Z",
+   "away": {
+    "abbr": "ATL",
+    "nick": "Hawks",
+    "name": "Atlanta Hawks",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "MIA",
+    "nick": "Heat",
+    "name": "Miami Heat",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": 4.1,
+     "pf": 115.95,
+     "pa": 111.84,
+     "gp": 1,
+     "w": 13,
+     "l": 6
+    },
+    "h": {
+     "margin": 1.1,
+     "pf": 119.32,
+     "pa": 118.21,
+     "gp": 1,
+     "w": 12,
+     "l": 7
+    }
+   },
+   "inj": {
+    "ATL": [],
+    "MIA": []
+   },
+   "_odds": {
+    "home": 0.550911933298593,
+    "away": 0.44908806670140694
+   },
+   "market": {
+    "spreadHome": -2.5,
+    "total": 235.5,
+    "book": "Pinnacle"
+   },
+   "pre": {
+    "pHome": 0.5544,
+    "predMargin": 1.642,
+    "pickSU": "home",
+    "blended": true,
+    "edge": 0.0035,
+    "edgeSide": "home",
+    "isValue": false,
+    "spreadHome": -2.5,
+    "atsLean": "away"
+   }
+  },
+  {
+   "id": "401910071",
+   "state": "pre",
+   "date": "2026-12-02",
+   "start": "2026-12-02T01:00Z",
+   "away": {
+    "abbr": "NY",
+    "nick": "Knicks",
+    "name": "New York Knicks",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "CHI",
+    "nick": "Bulls",
+    "name": "Chicago Bulls",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": 4.5,
+     "pf": 109.3,
+     "pa": 104.85,
+     "gp": 1,
+     "w": 12,
+     "l": 8
+    },
+    "h": {
+     "margin": -5.8,
+     "pf": 115.95,
+     "pa": 121.74,
+     "gp": 1,
+     "w": 7,
+     "l": 12
+    }
+   },
+   "inj": {
+    "NY": [],
+    "CHI": []
+   },
+   "_odds": {
+    "home": 0.2662931531679988,
+    "away": 0.7337068468320013
+   },
+   "market": {
+    "spreadHome": 8.0,
+    "total": 222.0,
+    "book": "Pinnacle"
+   },
+   "pre": {
+    "pHome": 0.3199,
+    "predMargin": -5.617,
+    "pickSU": "away",
+    "blended": true,
+    "edge": 0.0536,
+    "edgeSide": "home",
+    "isValue": false,
+    "spreadHome": 8.0,
+    "atsLean": "home"
+   }
+  },
+  {
+   "id": "401910072",
+   "state": "pre",
+   "date": "2026-12-02",
+   "start": "2026-12-02T01:30Z",
+   "away": {
+    "abbr": "TOR",
+    "nick": "Raptors",
+    "name": "Toronto Raptors",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "HOU",
+    "nick": "Rockets",
+    "name": "Houston Rockets",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": 1.8,
+     "pf": 112.53,
+     "pa": 110.68,
+     "gp": 1,
+     "w": 8,
+     "l": 11
+    },
+    "h": {
+     "margin": 9.3,
+     "pf": 118.24,
+     "pa": 108.86,
+     "gp": 1,
+     "w": 16,
+     "l": 5
+    }
+   },
+   "inj": {
+    "TOR": [],
+    "HOU": []
+   },
+   "_odds": {
+    "home": 0.6626945046287177,
+    "away": 0.3373054953712823
+   },
+   "market": {
+    "spreadHome": -6.0,
+    "total": 217.5,
+    "book": "Pinnacle"
+   },
+   "pre": {
+    "pHome": 0.6536,
+    "predMargin": 4.739,
+    "pickSU": "home",
+    "blended": true,
+    "edge": 0.0091,
+    "edgeSide": "away",
+    "isValue": false,
+    "spreadHome": -6.0,
+    "atsLean": "away"
+   }
+  },
+  {
+   "id": "401910073",
+   "state": "pre",
+   "date": "2026-12-02",
+   "start": "2026-12-02T02:00Z",
    "away": {
     "abbr": "LAC",
     "nick": "Clippers",
     "name": "LA Clippers",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "PHX",
+    "nick": "Suns",
+    "name": "Phoenix Suns",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": -6.9,
+     "pf": 109.21,
+     "pa": 116.05,
+     "gp": 1,
+     "w": 4,
+     "l": 15
+    },
+    "h": {
+     "margin": -1.7,
+     "pf": 113.11,
+     "pa": 114.79,
+     "gp": 1,
+     "w": 9,
+     "l": 10
+    }
+   },
+   "inj": {
+    "LAC": [],
+    "PHX": []
+   },
+   "_odds": null,
+   "market": null,
+   "pre": {
+    "pHome": 0.6065,
+    "predMargin": 3.243,
+    "pickSU": "home",
+    "blended": false,
+    "edge": null,
+    "edgeSide": null,
+    "isValue": false,
+    "spreadHome": null,
+    "atsLean": null
+   }
+  },
+  {
+   "id": "401910075",
+   "state": "pre",
+   "date": "2026-12-02",
+   "start": "2026-12-02T03:00Z",
+   "away": {
+    "abbr": "UTAH",
+    "nick": "Jazz",
+    "name": "Utah Jazz",
     "pitcher": null
    },
    "home": {
@@ -22,44 +375,51 @@
    "_s": {
     "a": {
      "margin": -7.1,
-     "pf": 109.56,
-     "pa": 116.67,
+     "pf": 108.0,
+     "pa": 115.1,
      "gp": 1,
      "w": 4,
-     "l": 14
+     "l": 17
     },
     "h": {
-     "margin": -0.9,
-     "pf": 111.26,
-     "pa": 112.16,
+     "margin": -0.8,
+     "pf": 110.95,
+     "pa": 111.7,
      "gp": 1,
-     "w": 10,
+     "w": 11,
      "l": 9
     }
    },
    "inj": {
-    "LAC": [],
+    "UTAH": [],
     "GS": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.6040747742070993,
+    "away": 0.3959252257929007
+   },
+   "market": {
+    "spreadHome": -4.0,
+    "total": 217.0,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.6111,
-    "predMargin": 3.386,
+    "pHome": 0.6056,
+    "predMargin": 3.213,
     "pickSU": "home",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "blended": true,
+    "edge": 0.0015,
+    "edgeSide": "home",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": -4.0,
+    "atsLean": "away"
    }
   },
   {
-   "id": "401910060",
-   "state": "in",
-   "date": "2026-11-30",
-   "start": "2026-11-30T02:00Z",
+   "id": "401910074",
+   "state": "pre",
+   "date": "2026-12-02",
+   "start": "2026-12-02T04:00Z",
    "away": {
     "abbr": "MIN",
     "nick": "Timberwolves",
@@ -67,123 +427,63 @@
     "pitcher": null
    },
    "home": {
-    "abbr": "SAC",
-    "nick": "Kings",
-    "name": "Sacramento Kings",
+    "abbr": "POR",
+    "nick": "Trail Blazers",
+    "name": "Portland Trail Blazers",
     "pitcher": null
    },
    "_s": {
     "a": {
-     "margin": 9.6,
-     "pf": 115.85,
-     "pa": 106.2,
+     "margin": 10.1,
+     "pf": 115.86,
+     "pa": 105.81,
      "gp": 1,
-     "w": 14,
+     "w": 15,
      "l": 6
     },
     "h": {
-     "margin": -12.9,
-     "pf": 107.0,
-     "pa": 119.89,
+     "margin": 7.0,
+     "pf": 116.5,
+     "pa": 109.5,
      "gp": 1,
-     "w": 2,
-     "l": 16
+     "w": 14,
+     "l": 6
     }
    },
    "inj": {
     "MIN": [],
-    "SAC": []
+    "POR": []
    },
    "_odds": {
-    "home": 0.10128307028500058,
-    "away": 0.8987169297149995
+    "home": 0.5702624509196116,
+    "away": 0.4297375490803885
    },
    "market": {
-    "spreadHome": 15.5,
+    "spreadHome": -3.5,
     "total": 219.5,
     "book": "Pinnacle"
    },
    "pre": {
-    "pHome": 0.1763,
-    "predMargin": -11.156,
-    "pickSU": "away",
-    "blended": true,
-    "edge": 0.075,
-    "edgeSide": "home",
-    "isValue": false,
-    "spreadHome": 15.5,
-    "atsLean": "home"
-   }
-  },
-  {
-   "id": "401910061",
-   "state": "pre",
-   "date": "2026-12-01",
-   "start": "2026-12-01T00:00Z",
-   "away": {
-    "abbr": "WSH",
-    "nick": "Wizards",
-    "name": "Washington Wizards",
-    "pitcher": null
-   },
-   "home": {
-    "abbr": "CHA",
-    "nick": "Hornets",
-    "name": "Charlotte Hornets",
-    "pitcher": null
-   },
-   "_s": {
-    "a": {
-     "margin": -6.5,
-     "pf": 109.65,
-     "pa": 116.2,
-     "gp": 1,
-     "w": 7,
-     "l": 13
-    },
-    "h": {
-     "margin": -9.4,
-     "pf": 101.72,
-     "pa": 111.06,
-     "gp": 1,
-     "w": 4,
-     "l": 14
-    }
-   },
-   "inj": {
-    "WSH": [],
-    "CHA": []
-   },
-   "_odds": {
-    "home": 0.567200557103064,
-    "away": 0.432799442896936
-   },
-   "market": {
-    "spreadHome": -2.9,
-    "total": 214.6,
-    "book": "國際均盤"
-   },
-   "pre": {
-    "pHome": 0.5676,
-    "predMargin": 2.042,
+    "pHome": 0.5698,
+    "predMargin": 2.111,
     "pickSU": "home",
     "blended": true,
     "edge": 0.0004,
-    "edgeSide": "home",
+    "edgeSide": "away",
     "isValue": false,
-    "spreadHome": -2.9,
+    "spreadHome": -3.5,
     "atsLean": "away"
    }
   },
   {
-   "id": "401910062",
+   "id": "401910076",
    "state": "pre",
-   "date": "2026-12-01",
-   "start": "2026-12-01T00:00Z",
+   "date": "2026-12-03",
+   "start": "2026-12-03T00:00Z",
    "away": {
-    "abbr": "DEN",
-    "nick": "Nuggets",
-    "name": "Denver Nuggets",
+    "abbr": "MEM",
+    "nick": "Grizzlies",
+    "name": "Memphis Grizzlies",
     "pitcher": null
    },
    "home": {
@@ -194,31 +494,31 @@
    },
    "_s": {
     "a": {
-     "margin": 0.4,
-     "pf": 115.61,
-     "pa": 115.17,
+     "margin": 8.4,
+     "pf": 118.57,
+     "pa": 110.24,
      "gp": 1,
-     "w": 11,
-     "l": 7
+     "w": 15,
+     "l": 6
     },
     "h": {
-     "margin": 5.4,
-     "pf": 112.21,
-     "pa": 106.79,
+     "margin": 5.8,
+     "pf": 112.2,
+     "pa": 106.4,
      "gp": 1,
-     "w": 12,
+     "w": 13,
      "l": 7
     }
    },
    "inj": {
-    "DEN": [],
+    "MEM": [],
     "DET": []
    },
    "_odds": null,
    "market": null,
    "pre": {
-    "pHome": 0.6056,
-    "predMargin": 3.214,
+    "pHome": 0.5704,
+    "predMargin": 2.129,
     "pickSU": "home",
     "blended": false,
     "edge": null,
@@ -229,109 +529,49 @@
    }
   },
   {
-   "id": "401910063",
+   "id": "401910077",
    "state": "pre",
-   "date": "2026-12-01",
-   "start": "2026-12-01T00:30Z",
+   "date": "2026-12-03",
+   "start": "2026-12-03T00:00Z",
    "away": {
-    "abbr": "OKC",
-    "nick": "Thunder",
-    "name": "Oklahoma City Thunder",
+    "abbr": "DEN",
+    "nick": "Nuggets",
+    "name": "Denver Nuggets",
     "pitcher": null
    },
    "home": {
-    "abbr": "BKN",
-    "nick": "Nets",
-    "name": "Brooklyn Nets",
+    "abbr": "PHI",
+    "nick": "76ers",
+    "name": "Philadelphia 76ers",
     "pitcher": null
    },
    "_s": {
     "a": {
-     "margin": 2.1,
-     "pf": 112.9,
-     "pa": 110.8,
+     "margin": -0.3,
+     "pf": 114.74,
+     "pa": 115.0,
      "gp": 1,
-     "w": 10,
-     "l": 10
+     "w": 11,
+     "l": 8
     },
     "h": {
-     "margin": -8.4,
-     "pf": 110.58,
-     "pa": 119.0,
-     "gp": 1,
-     "w": 5,
-     "l": 14
-    }
-   },
-   "inj": {
-    "OKC": [],
-    "BKN": []
-   },
-   "_odds": {
-    "home": 0.2755650033564556,
-    "away": 0.7244349966435443
-   },
-   "market": {
-    "spreadHome": 7.6,
-    "total": 225.4,
-    "book": "國際均盤"
-   },
-   "pre": {
-    "pHome": 0.3271,
-    "predMargin": -5.375,
-    "pickSU": "away",
-    "blended": true,
-    "edge": 0.0515,
-    "edgeSide": "home",
-    "isValue": false,
-    "spreadHome": 7.6,
-    "atsLean": "home"
-   }
-  },
-  {
-   "id": "401910064",
-   "state": "pre",
-   "date": "2026-12-01",
-   "start": "2026-12-01T00:30Z",
-   "away": {
-    "abbr": "LAL",
-    "nick": "Lakers",
-    "name": "Los Angeles Lakers",
-    "pitcher": null
-   },
-   "home": {
-    "abbr": "HOU",
-    "nick": "Rockets",
-    "name": "Houston Rockets",
-    "pitcher": null
-   },
-   "_s": {
-    "a": {
-     "margin": 6.2,
-     "pf": 117.4,
-     "pa": 111.15,
+     "margin": 1.2,
+     "pf": 113.81,
+     "pa": 112.57,
      "gp": 1,
      "w": 16,
-     "l": 4
-    },
-    "h": {
-     "margin": 9.6,
-     "pf": 118.65,
-     "pa": 109.05,
-     "gp": 1,
-     "w": 15,
      "l": 5
     }
    },
    "inj": {
-    "LAL": [],
-    "HOU": []
+    "DEN": [],
+    "PHI": []
    },
    "_odds": null,
    "market": null,
    "pre": {
-    "pHome": 0.5982,
-    "predMargin": 2.986,
+    "pHome": 0.5895,
+    "predMargin": 2.714,
     "pickSU": "home",
     "blended": false,
     "edge": null,
@@ -342,14 +582,67 @@
    }
   },
   {
-   "id": "401910065",
+   "id": "401910078",
    "state": "pre",
-   "date": "2026-12-01",
-   "start": "2026-12-01T01:00Z",
+   "date": "2026-12-03",
+   "start": "2026-12-03T00:30Z",
    "away": {
+    "abbr": "CHA",
+    "nick": "Hornets",
+    "name": "Charlotte Hornets",
+    "pitcher": null
+   },
+   "home": {
     "abbr": "BOS",
     "nick": "Celtics",
     "name": "Boston Celtics",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": -8.2,
+     "pf": 102.42,
+     "pa": 110.63,
+     "gp": 1,
+     "w": 5,
+     "l": 14
+    },
+    "h": {
+     "margin": 8.2,
+     "pf": 111.33,
+     "pa": 103.14,
+     "gp": 1,
+     "w": 13,
+     "l": 8
+    }
+   },
+   "inj": {
+    "CHA": [],
+    "BOS": []
+   },
+   "_odds": null,
+   "market": null,
+   "pre": {
+    "pHome": 0.6567,
+    "predMargin": 4.843,
+    "pickSU": "home",
+    "blended": false,
+    "edge": null,
+    "edgeSide": null,
+    "isValue": false,
+    "spreadHome": null,
+    "atsLean": null
+   }
+  },
+  {
+   "id": "401910079",
+   "state": "pre",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": {
+    "abbr": "ORL",
+    "nick": "Magic",
+    "name": "Orlando Magic",
     "pitcher": null
    },
    "home": {
@@ -360,31 +653,31 @@
    },
    "_s": {
     "a": {
-     "margin": 7.4,
-     "pf": 110.65,
-     "pa": 103.25,
+     "margin": -2.7,
+     "pf": 107.89,
+     "pa": 110.63,
+     "gp": 1,
+     "w": 9,
+     "l": 10
+    },
+    "h": {
+     "margin": 0.0,
+     "pf": 112.25,
+     "pa": 112.35,
      "gp": 1,
      "w": 12,
      "l": 8
-    },
-    "h": {
-     "margin": 1.1,
-     "pf": 112.84,
-     "pa": 111.68,
-     "gp": 1,
-     "w": 12,
-     "l": 7
     }
    },
    "inj": {
-    "BOS": [],
+    "ORL": [],
     "DAL": []
    },
    "_odds": null,
    "market": null,
    "pre": {
-    "pHome": 0.553,
-    "predMargin": 1.6,
+    "pHome": 0.595,
+    "predMargin": 2.886,
     "pickSU": "home",
     "blended": false,
     "edge": null,
@@ -395,14 +688,14 @@
    }
   },
   {
-   "id": "401910066",
+   "id": "401910080",
    "state": "pre",
-   "date": "2026-12-01",
-   "start": "2026-12-01T01:00Z",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
    "away": {
-    "abbr": "SA",
-    "nick": "Spurs",
-    "name": "San Antonio Spurs",
+    "abbr": "NY",
+    "nick": "Knicks",
+    "name": "New York Knicks",
     "pitcher": null
    },
    "home": {
@@ -413,32 +706,32 @@
    },
    "_s": {
     "a": {
-     "margin": 11.3,
-     "pf": 116.81,
-     "pa": 105.48,
+     "margin": 4.5,
+     "pf": 109.3,
+     "pa": 104.85,
      "gp": 1,
-     "w": 17,
-     "l": 4
+     "w": 12,
+     "l": 8
     },
     "h": {
-     "margin": -10.4,
-     "pf": 109.0,
-     "pa": 119.43,
+     "margin": -9.7,
+     "pf": 110.05,
+     "pa": 119.68,
      "gp": 1,
-     "w": 3,
+     "w": 4,
      "l": 18
     }
    },
    "inj": {
-    "SA": [],
+    "NY": [],
     "MIL": []
    },
    "_odds": null,
    "market": null,
    "pre": {
-    "pHome": 0.4801,
-    "predMargin": -0.6,
-    "pickSU": "away",
+    "pHome": 0.5157,
+    "predMargin": 0.471,
+    "pickSU": "home",
     "blended": false,
     "edge": null,
     "edgeSide": null,
@@ -448,49 +741,314 @@
    }
   },
   {
-   "id": "401910067",
+   "id": "401910081",
    "state": "pre",
-   "date": "2026-12-01",
-   "start": "2026-12-01T03:00Z",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
    "away": {
+    "abbr": "LAL",
+    "nick": "Lakers",
+    "name": "Los Angeles Lakers",
+    "pitcher": null
+   },
+   "home": {
     "abbr": "NO",
     "nick": "Pelicans",
     "name": "New Orleans Pelicans",
     "pitcher": null
    },
+   "_s": {
+    "a": {
+     "margin": 5.7,
+     "pf": 116.81,
+     "pa": 111.1,
+     "gp": 1,
+     "w": 16,
+     "l": 5
+    },
+    "h": {
+     "margin": -6.6,
+     "pf": 113.77,
+     "pa": 120.41,
+     "gp": 1,
+     "w": 7,
+     "l": 15
+    }
+   },
+   "inj": {
+    "LAL": [],
+    "NO": []
+   },
+   "_odds": null,
+   "market": null,
+   "pre": {
+    "pHome": 0.5247,
+    "predMargin": 0.743,
+    "pickSU": "home",
+    "blended": false,
+    "edge": null,
+    "edgeSide": null,
+    "isValue": false,
+    "spreadHome": null,
+    "atsLean": null
+   }
+  },
+  {
+   "id": "401910082",
+   "state": "pre",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": {
+    "abbr": "BKN",
+    "nick": "Nets",
+    "name": "Brooklyn Nets",
+    "pitcher": null
+   },
    "home": {
+    "abbr": "OKC",
+    "nick": "Thunder",
+    "name": "Oklahoma City Thunder",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": -8.4,
+     "pf": 110.1,
+     "pa": 118.5,
+     "gp": 1,
+     "w": 5,
+     "l": 15
+    },
+    "h": {
+     "margin": 2.4,
+     "pf": 112.71,
+     "pa": 110.33,
+     "gp": 1,
+     "w": 11,
+     "l": 10
+    }
+   },
+   "inj": {
+    "BKN": [],
+    "OKC": []
+   },
+   "_odds": null,
+   "market": null,
+   "pre": {
+    "pHome": 0.6319,
+    "predMargin": 4.043,
+    "pickSU": "home",
+    "blended": false,
+    "edge": null,
+    "edgeSide": null,
+    "isValue": false,
+    "spreadHome": null,
+    "atsLean": null
+   }
+  },
+  {
+   "id": "401910085",
+   "state": "pre",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": {
+    "abbr": "IND",
+    "nick": "Pacers",
+    "name": "Indiana Pacers",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "ATL",
+    "nick": "Hawks",
+    "name": "Atlanta Hawks",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": -4.3,
+     "pf": 110.85,
+     "pa": 115.1,
+     "gp": 1,
+     "w": 6,
+     "l": 14
+    },
+    "h": {
+     "margin": 4.1,
+     "pf": 115.95,
+     "pa": 111.84,
+     "gp": 1,
+     "w": 13,
+     "l": 6
+    }
+   },
+   "inj": {
+    "IND": [],
+    "ATL": []
+   },
+   "_odds": null,
+   "market": null,
+   "pre": {
+    "pHome": 0.6211,
+    "predMargin": 3.7,
+    "pickSU": "home",
+    "blended": false,
+    "edge": null,
+    "edgeSide": null,
+    "isValue": false,
+    "spreadHome": null,
+    "atsLean": null
+   }
+  },
+  {
+   "id": "401910088",
+   "state": "pre",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": {
+    "abbr": "TOR",
+    "nick": "Raptors",
+    "name": "Toronto Raptors",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "SA",
+    "nick": "Spurs",
+    "name": "San Antonio Spurs",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": 1.8,
+     "pf": 112.53,
+     "pa": 110.68,
+     "gp": 1,
+     "w": 8,
+     "l": 11
+    },
+    "h": {
+     "margin": 10.5,
+     "pf": 117.18,
+     "pa": 106.68,
+     "gp": 1,
+     "w": 17,
+     "l": 5
+    }
+   },
+   "inj": {
+    "TOR": [],
+    "SA": []
+   },
+   "_odds": null,
+   "market": null,
+   "pre": {
+    "pHome": 0.6224,
+    "predMargin": 3.743,
+    "pickSU": "home",
+    "blended": false,
+    "edge": null,
+    "edgeSide": null,
+    "isValue": false,
+    "spreadHome": null,
+    "atsLean": null
+   }
+  },
+  {
+   "id": "401910083",
+   "state": "pre",
+   "date": "2026-12-03",
+   "start": "2026-12-03T02:00Z",
+   "away": {
     "abbr": "SAC",
     "nick": "Kings",
     "name": "Sacramento Kings",
     "pitcher": null
    },
+   "home": {
+    "abbr": "PHX",
+    "nick": "Suns",
+    "name": "Phoenix Suns",
+    "pitcher": null
+   },
    "_s": {
     "a": {
-     "margin": -7.3,
-     "pf": 113.81,
-     "pa": 121.14,
-     "gp": 1,
-     "w": 6,
-     "l": 15
-    },
-    "h": {
      "margin": -12.9,
-     "pf": 107.0,
-     "pa": 119.89,
+     "pf": 106.45,
+     "pa": 119.35,
      "gp": 1,
      "w": 2,
-     "l": 16
+     "l": 18
+    },
+    "h": {
+     "margin": -1.7,
+     "pf": 113.11,
+     "pa": 114.79,
+     "gp": 1,
+     "w": 9,
+     "l": 10
     }
    },
    "inj": {
-    "NO": [],
-    "SAC": []
+    "SAC": [],
+    "PHX": []
    },
    "_odds": null,
    "market": null,
    "pre": {
-    "pHome": 0.5563,
-    "predMargin": 1.7,
+    "pHome": 0.6337,
+    "predMargin": 4.1,
+    "pickSU": "home",
+    "blended": false,
+    "edge": null,
+    "edgeSide": null,
+    "isValue": false,
+    "spreadHome": null,
+    "atsLean": null
+   }
+  },
+  {
+   "id": "401910084",
+   "state": "pre",
+   "date": "2026-12-03",
+   "start": "2026-12-03T03:30Z",
+   "away": {
+    "abbr": "MIN",
+    "nick": "Timberwolves",
+    "name": "Minnesota Timberwolves",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "LAC",
+    "nick": "Clippers",
+    "name": "LA Clippers",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": 10.1,
+     "pf": 115.86,
+     "pa": 105.81,
+     "gp": 1,
+     "w": 15,
+     "l": 6
+    },
+    "h": {
+     "margin": -6.9,
+     "pf": 109.21,
+     "pa": 116.05,
+     "gp": 1,
+     "w": 4,
+     "l": 15
+    }
+   },
+   "inj": {
+    "MIN": [],
+    "LAC": []
+   },
+   "_odds": null,
+   "market": null,
+   "pre": {
+    "pHome": 0.5024,
+    "predMargin": 0.071,
     "pickSU": "home",
     "blended": false,
     "edge": null,
@@ -504,19 +1062,159 @@
  "mlb": [],
  "stats": {
   "su": [
-   227,
-   152
+   222,
+   145
   ],
   "value": [
-   1,
+   0,
    3
   ],
   "ats": [
-   102,
-   98
+   94,
+   97
   ]
  },
  "recent": [
+  {
+   "lg": "nba",
+   "date": "2026-12-01",
+   "start": "2026-12-01T03:00Z",
+   "away": "NO",
+   "home": "SAC",
+   "awayScore": 113,
+   "homeScore": 105,
+   "winner": "away",
+   "pickSU": "home",
+   "pHome": 0.5563,
+   "suHit": false,
+   "isValue": false,
+   "edge": null,
+   "edgeSide": null,
+   "valueHit": null,
+   "spreadHome": null,
+   "atsLean": null,
+   "atsHit": null
+  },
+  {
+   "lg": "nba",
+   "date": "2026-12-01",
+   "start": "2026-12-01T01:00Z",
+   "away": "SA",
+   "home": "MIL",
+   "awayScore": 125,
+   "homeScore": 132,
+   "winner": "home",
+   "pickSU": "away",
+   "pHome": 0.4801,
+   "suHit": false,
+   "isValue": false,
+   "edge": null,
+   "edgeSide": null,
+   "valueHit": null,
+   "spreadHome": null,
+   "atsLean": null,
+   "atsHit": null
+  },
+  {
+   "lg": "nba",
+   "date": "2026-12-01",
+   "start": "2026-12-01T00:30Z",
+   "away": "LAL",
+   "home": "HOU",
+   "awayScore": 105,
+   "homeScore": 110,
+   "winner": "home",
+   "pickSU": "home",
+   "pHome": 0.5982,
+   "suHit": true,
+   "isValue": false,
+   "edge": null,
+   "edgeSide": null,
+   "valueHit": null,
+   "spreadHome": null,
+   "atsLean": null,
+   "atsHit": null
+  },
+  {
+   "lg": "nba",
+   "date": "2026-12-01",
+   "start": "2026-12-01T00:00Z",
+   "away": "DEN",
+   "home": "DET",
+   "awayScore": 99,
+   "homeScore": 112,
+   "winner": "home",
+   "pickSU": "home",
+   "pHome": 0.6056,
+   "suHit": true,
+   "isValue": false,
+   "edge": null,
+   "edgeSide": null,
+   "valueHit": null,
+   "spreadHome": null,
+   "atsLean": null,
+   "atsHit": null
+  },
+  {
+   "lg": "nba",
+   "date": "2026-12-01",
+   "start": "2026-12-01T01:00Z",
+   "away": "BOS",
+   "home": "DAL",
+   "awayScore": 125,
+   "homeScore": 101,
+   "winner": "away",
+   "pickSU": "home",
+   "pHome": 0.553,
+   "suHit": false,
+   "isValue": false,
+   "edge": null,
+   "edgeSide": null,
+   "valueHit": null,
+   "spreadHome": null,
+   "atsLean": null,
+   "atsHit": null
+  },
+  {
+   "lg": "nba",
+   "date": "2026-12-01",
+   "start": "2026-12-01T00:00Z",
+   "away": "WSH",
+   "home": "CHA",
+   "awayScore": 103,
+   "homeScore": 115,
+   "winner": "home",
+   "pickSU": "home",
+   "pHome": 0.5676,
+   "suHit": true,
+   "isValue": false,
+   "edge": 0.0004,
+   "edgeSide": "home",
+   "valueHit": null,
+   "spreadHome": -2.9,
+   "atsLean": "away",
+   "atsHit": false
+  },
+  {
+   "lg": "nba",
+   "date": "2026-12-01",
+   "start": "2026-12-01T00:30Z",
+   "away": "OKC",
+   "home": "BKN",
+   "awayScore": 109,
+   "homeScore": 101,
+   "winner": "away",
+   "pickSU": "away",
+   "pHome": 0.3271,
+   "suHit": true,
+   "isValue": false,
+   "edge": 0.0515,
+   "edgeSide": "home",
+   "valueHit": null,
+   "spreadHome": 7.6,
+   "atsLean": "home",
+   "atsHit": false
+  },
   {
    "lg": "nba",
    "date": "2026-11-29",
@@ -1576,156 +2274,339 @@
    "spreadHome": 2.5,
    "atsLean": "home",
    "atsHit": true
-  },
-  {
-   "lg": "nba",
-   "date": "2026-11-21",
-   "start": "2026-11-21T02:30Z",
-   "away": "PHX",
-   "home": "UTAH",
-   "awayScore": 111,
-   "homeScore": 101,
-   "winner": "away",
-   "pickSU": "away",
-   "pHome": 0.4221,
-   "suHit": true,
-   "isValue": false,
-   "edge": 0.0336,
-   "edgeSide": "home",
-   "valueHit": null,
-   "spreadHome": 4.3,
-   "atsLean": "home",
-   "atsHit": false
-  },
-  {
-   "lg": "nba",
-   "date": "2026-11-21",
-   "start": "2026-11-21T18:00Z",
-   "away": "MIL",
-   "home": "PHI",
-   "awayScore": 129,
-   "homeScore": 132,
-   "winner": "home",
-   "pickSU": "home",
-   "pHome": 0.7873,
-   "suHit": true,
-   "isValue": false,
-   "edge": 0.0332,
-   "edgeSide": "away",
-   "valueHit": null,
-   "spreadHome": -12.0,
-   "atsLean": "away",
-   "atsHit": true
-  },
-  {
-   "lg": "nba",
-   "date": "2026-11-21",
-   "start": "2026-11-21T01:00Z",
-   "away": "NO",
-   "home": "OKC",
-   "awayScore": 120,
-   "homeScore": 126,
-   "winner": "home",
-   "pickSU": "home",
-   "pHome": 0.7637,
-   "suHit": true,
-   "isValue": false,
-   "edge": 0.0318,
-   "edgeSide": "away",
-   "valueHit": null,
-   "spreadHome": -11.0,
-   "atsLean": "away",
-   "atsHit": true
-  },
-  {
-   "lg": "nba",
-   "date": "2026-11-21",
-   "start": "2026-11-21T03:00Z",
-   "away": "SAC",
-   "home": "LAL",
-   "awayScore": 104,
-   "homeScore": 106,
-   "winner": "home",
-   "pickSU": "home",
-   "pHome": 0.8229,
-   "suHit": true,
-   "isValue": false,
-   "edge": 0.0371,
-   "edgeSide": "away",
-   "valueHit": null,
-   "spreadHome": -14.5,
-   "atsLean": "away",
-   "atsHit": true
-  },
-  {
-   "lg": "nba",
-   "date": "2026-11-21",
-   "start": "2026-11-21T00:30Z",
-   "away": "TOR",
-   "home": "DET",
-   "awayScore": 105,
-   "homeScore": 102,
-   "winner": "away",
-   "pickSU": "home",
-   "pHome": 0.6943,
-   "suHit": false,
-   "isValue": false,
-   "edge": 0.0205,
-   "edgeSide": "away",
-   "valueHit": null,
-   "spreadHome": -7.5,
-   "atsLean": "away",
-   "atsHit": true
-  },
-  {
-   "lg": "nba",
-   "date": "2026-11-21",
-   "start": "2026-11-21T03:00Z",
-   "away": "HOU",
-   "home": "DEN",
-   "awayScore": 124,
-   "homeScore": 133,
-   "winner": "home",
-   "pickSU": "home",
-   "pHome": 0.5483,
-   "suHit": true,
-   "isValue": false,
-   "edge": 0.0005,
-   "edgeSide": "away",
-   "valueHit": null,
-   "spreadHome": -2.4,
-   "atsLean": "away",
-   "atsHit": false
-  },
-  {
-   "lg": "nba",
-   "date": "2026-11-21",
-   "start": "2026-11-21T00:30Z",
-   "away": "IND",
-   "home": "CLE",
-   "awayScore": 119,
-   "homeScore": 128,
-   "winner": "home",
-   "pickSU": "home",
-   "pHome": 0.6659,
-   "suHit": true,
-   "isValue": false,
-   "edge": 0.0147,
-   "edgeSide": "away",
-   "valueHit": null,
-   "spreadHome": -7.3,
-   "atsLean": "away",
-   "atsHit": false
   }
  ],
  "_history": {
+  "nba:401910076": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T00:00Z",
+   "away": "MEM",
+   "home": "DET",
+   "graded": false,
+   "pHome": 0.5704,
+   "predMargin": 2.129,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910077": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T00:00Z",
+   "away": "DEN",
+   "home": "PHI",
+   "graded": false,
+   "pHome": 0.5895,
+   "predMargin": 2.714,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910078": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T00:30Z",
+   "away": "CHA",
+   "home": "BOS",
+   "graded": false,
+   "pHome": 0.6567,
+   "predMargin": 4.843,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910079": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": "ORL",
+   "home": "DAL",
+   "graded": false,
+   "pHome": 0.595,
+   "predMargin": 2.886,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910080": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": "NY",
+   "home": "MIL",
+   "graded": false,
+   "pHome": 0.5157,
+   "predMargin": 0.471,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910081": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": "LAL",
+   "home": "NO",
+   "graded": false,
+   "pHome": 0.5247,
+   "predMargin": 0.743,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910082": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": "BKN",
+   "home": "OKC",
+   "graded": false,
+   "pHome": 0.6319,
+   "predMargin": 4.043,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910085": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": "IND",
+   "home": "ATL",
+   "graded": false,
+   "pHome": 0.6211,
+   "predMargin": 3.7,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910088": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T01:00Z",
+   "away": "TOR",
+   "home": "SA",
+   "graded": false,
+   "pHome": 0.6224,
+   "predMargin": 3.743,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910083": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T02:00Z",
+   "away": "SAC",
+   "home": "PHX",
+   "graded": false,
+   "pHome": 0.6337,
+   "predMargin": 4.1,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910084": {
+   "lg": "nba",
+   "date": "2026-12-03",
+   "start": "2026-12-03T03:30Z",
+   "away": "MIN",
+   "home": "LAC",
+   "graded": false,
+   "pHome": 0.5024,
+   "predMargin": 0.071,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910068": {
+   "lg": "nba",
+   "date": "2026-12-02",
+   "start": "2026-12-02T00:00Z",
+   "away": "IND",
+   "home": "CLE",
+   "graded": false,
+   "pHome": 0.5858,
+   "predMargin": 2.602,
+   "pickSU": "home",
+   "blended": true,
+   "edge": 0.0043,
+   "edgeSide": "home",
+   "isValue": false,
+   "spreadHome": -3.0,
+   "atsLean": "away"
+  },
+  "nba:401910069": {
+   "lg": "nba",
+   "date": "2026-12-02",
+   "start": "2026-12-02T00:00Z",
+   "away": "MEM",
+   "home": "PHI",
+   "graded": false,
+   "pHome": 0.6325,
+   "predMargin": 4.062,
+   "pickSU": "home",
+   "blended": true,
+   "edge": 0.0209,
+   "edgeSide": "away",
+   "isValue": false,
+   "spreadHome": -5.0,
+   "atsLean": "away"
+  },
+  "nba:401910070": {
+   "lg": "nba",
+   "date": "2026-12-02",
+   "start": "2026-12-02T00:30Z",
+   "away": "ATL",
+   "home": "MIA",
+   "graded": false,
+   "pHome": 0.5544,
+   "predMargin": 1.642,
+   "pickSU": "home",
+   "blended": true,
+   "edge": 0.0035,
+   "edgeSide": "home",
+   "isValue": false,
+   "spreadHome": -2.5,
+   "atsLean": "away"
+  },
+  "nba:401910071": {
+   "lg": "nba",
+   "date": "2026-12-02",
+   "start": "2026-12-02T01:00Z",
+   "away": "NY",
+   "home": "CHI",
+   "graded": false,
+   "pHome": 0.3199,
+   "predMargin": -5.617,
+   "pickSU": "away",
+   "blended": true,
+   "edge": 0.0536,
+   "edgeSide": "home",
+   "isValue": false,
+   "spreadHome": 8.0,
+   "atsLean": "home"
+  },
+  "nba:401910072": {
+   "lg": "nba",
+   "date": "2026-12-02",
+   "start": "2026-12-02T01:30Z",
+   "away": "TOR",
+   "home": "HOU",
+   "graded": false,
+   "pHome": 0.6536,
+   "predMargin": 4.739,
+   "pickSU": "home",
+   "blended": true,
+   "edge": 0.0091,
+   "edgeSide": "away",
+   "isValue": false,
+   "spreadHome": -6.0,
+   "atsLean": "away"
+  },
+  "nba:401910073": {
+   "lg": "nba",
+   "date": "2026-12-02",
+   "start": "2026-12-02T02:00Z",
+   "away": "LAC",
+   "home": "PHX",
+   "graded": false,
+   "pHome": 0.6065,
+   "predMargin": 3.243,
+   "pickSU": "home",
+   "blended": false,
+   "edge": null,
+   "edgeSide": null,
+   "isValue": false,
+   "spreadHome": null,
+   "atsLean": null
+  },
+  "nba:401910075": {
+   "lg": "nba",
+   "date": "2026-12-02",
+   "start": "2026-12-02T03:00Z",
+   "away": "UTAH",
+   "home": "GS",
+   "graded": false,
+   "pHome": 0.6056,
+   "predMargin": 3.213,
+   "pickSU": "home",
+   "blended": true,
+   "edge": 0.0015,
+   "edgeSide": "home",
+   "isValue": false,
+   "spreadHome": -4.0,
+   "atsLean": "away"
+  },
+  "nba:401910074": {
+   "lg": "nba",
+   "date": "2026-12-02",
+   "start": "2026-12-02T04:00Z",
+   "away": "MIN",
+   "home": "POR",
+   "graded": false,
+   "pHome": 0.5698,
+   "predMargin": 2.111,
+   "pickSU": "home",
+   "blended": true,
+   "edge": 0.0004,
+   "edgeSide": "away",
+   "isValue": false,
+   "spreadHome": -3.5,
+   "atsLean": "away"
+  },
   "nba:401910061": {
    "lg": "nba",
    "date": "2026-12-01",
    "start": "2026-12-01T00:00Z",
    "away": "WSH",
    "home": "CHA",
-   "graded": false,
+   "graded": true,
    "pHome": 0.5676,
    "predMargin": 2.042,
    "pickSU": "home",
@@ -1734,7 +2615,13 @@
    "edgeSide": "home",
    "isValue": false,
    "spreadHome": -2.9,
-   "atsLean": "away"
+   "atsLean": "away",
+   "homeScore": 115,
+   "awayScore": 103,
+   "winner": "home",
+   "suHit": true,
+   "atsHit": false,
+   "valueHit": null
   },
   "nba:401910062": {
    "lg": "nba",
@@ -1742,7 +2629,7 @@
    "start": "2026-12-01T00:00Z",
    "away": "DEN",
    "home": "DET",
-   "graded": false,
+   "graded": true,
    "pHome": 0.6056,
    "predMargin": 3.214,
    "pickSU": "home",
@@ -1751,7 +2638,13 @@
    "edgeSide": null,
    "isValue": false,
    "spreadHome": null,
-   "atsLean": null
+   "atsLean": null,
+   "homeScore": 112,
+   "awayScore": 99,
+   "winner": "home",
+   "suHit": true,
+   "atsHit": null,
+   "valueHit": null
   },
   "nba:401910063": {
    "lg": "nba",
@@ -1759,7 +2652,7 @@
    "start": "2026-12-01T00:30Z",
    "away": "OKC",
    "home": "BKN",
-   "graded": false,
+   "graded": true,
    "pHome": 0.3271,
    "predMargin": -5.375,
    "pickSU": "away",
@@ -1768,7 +2661,13 @@
    "edgeSide": "home",
    "isValue": false,
    "spreadHome": 7.6,
-   "atsLean": "home"
+   "atsLean": "home",
+   "homeScore": 101,
+   "awayScore": 109,
+   "winner": "away",
+   "suHit": true,
+   "atsHit": false,
+   "valueHit": null
   },
   "nba:401910064": {
    "lg": "nba",
@@ -1776,7 +2675,7 @@
    "start": "2026-12-01T00:30Z",
    "away": "LAL",
    "home": "HOU",
-   "graded": false,
+   "graded": true,
    "pHome": 0.5982,
    "predMargin": 2.986,
    "pickSU": "home",
@@ -1785,7 +2684,13 @@
    "edgeSide": null,
    "isValue": false,
    "spreadHome": null,
-   "atsLean": null
+   "atsLean": null,
+   "homeScore": 110,
+   "awayScore": 105,
+   "winner": "home",
+   "suHit": true,
+   "atsHit": null,
+   "valueHit": null
   },
   "nba:401910065": {
    "lg": "nba",
@@ -1793,7 +2698,7 @@
    "start": "2026-12-01T01:00Z",
    "away": "BOS",
    "home": "DAL",
-   "graded": false,
+   "graded": true,
    "pHome": 0.553,
    "predMargin": 1.6,
    "pickSU": "home",
@@ -1802,7 +2707,13 @@
    "edgeSide": null,
    "isValue": false,
    "spreadHome": null,
-   "atsLean": null
+   "atsLean": null,
+   "homeScore": 101,
+   "awayScore": 125,
+   "winner": "away",
+   "suHit": false,
+   "atsHit": null,
+   "valueHit": null
   },
   "nba:401910066": {
    "lg": "nba",
@@ -1810,7 +2721,7 @@
    "start": "2026-12-01T01:00Z",
    "away": "SA",
    "home": "MIL",
-   "graded": false,
+   "graded": true,
    "pHome": 0.4801,
    "predMargin": -0.6,
    "pickSU": "away",
@@ -1819,7 +2730,13 @@
    "edgeSide": null,
    "isValue": false,
    "spreadHome": null,
-   "atsLean": null
+   "atsLean": null,
+   "homeScore": 132,
+   "awayScore": 125,
+   "winner": "home",
+   "suHit": false,
+   "atsHit": null,
+   "valueHit": null
   },
   "nba:401910067": {
    "lg": "nba",
@@ -1827,7 +2744,7 @@
    "start": "2026-12-01T03:00Z",
    "away": "NO",
    "home": "SAC",
-   "graded": false,
+   "graded": true,
    "pHome": 0.5563,
    "predMargin": 1.7,
    "pickSU": "home",
@@ -1836,7 +2753,13 @@
    "edgeSide": null,
    "isValue": false,
    "spreadHome": null,
-   "atsLean": null
+   "atsLean": null,
+   "homeScore": 105,
+   "awayScore": 113,
+   "winner": "away",
+   "suHit": false,
+   "atsHit": null,
+   "valueHit": null
   },
   "nba:401910059": {
    "lg": "nba",
@@ -10354,443 +11277,6 @@
    "winner": "away",
    "suHit": false,
    "atsHit": null,
-   "valueHit": null
-  },
-  "nba:401898390": {
-   "lg": "nba",
-   "date": "2026-10-07",
-   "start": "2026-10-07T02:00Z",
-   "away": "LAL",
-   "home": "GS",
-   "graded": true,
-   "pHome": 0.5246,
-   "predMargin": 0.741,
-   "pickSU": "home",
-   "blended": true,
-   "edge": 0.011,
-   "edgeSide": "home",
-   "isValue": false,
-   "spreadHome": -1.5,
-   "atsLean": "away",
-   "homeScore": 124,
-   "awayScore": 98,
-   "winner": "home",
-   "suHit": true,
-   "atsHit": false,
-   "valueHit": null
-  },
-  "mlb:401908004": {
-   "lg": "mlb",
-   "date": "2026-10-07",
-   "start": "2026-10-07T01:30Z",
-   "away": "MIL",
-   "home": "SD",
-   "graded": true,
-   "pHome": 0.5568,
-   "predMargin": 0.643,
-   "pickSU": "home",
-   "blended": true,
-   "edge": 0.0063,
-   "edgeSide": "home",
-   "isValue": false,
-   "spreadHome": -1.5,
-   "atsLean": "away",
-   "homeScore": 4,
-   "awayScore": 3,
-   "winner": "home",
-   "suHit": true,
-   "atsHit": true,
-   "valueHit": null
-  },
-  "nba:401914123": {
-   "lg": "nba",
-   "date": "2026-10-07",
-   "start": "2026-10-07T23:00Z",
-   "away": "MIN",
-   "home": "IND",
-   "graded": true,
-   "pHome": 0.4929,
-   "predMargin": -0.214,
-   "pickSU": "away",
-   "blended": false,
-   "edge": null,
-   "edgeSide": null,
-   "isValue": false,
-   "spreadHome": null,
-   "atsLean": null,
-   "homeScore": 123,
-   "awayScore": 112,
-   "winner": "home",
-   "suHit": false,
-   "atsHit": null,
-   "valueHit": null
-  },
-  "mlb:401907992": {
-   "lg": "mlb",
-   "date": "2026-10-07",
-   "start": "2026-10-07T20:00Z",
-   "away": "CLE",
-   "home": "CHW",
-   "graded": true,
-   "pHome": 0.4815,
-   "predMargin": -0.209,
-   "pickSU": "away",
-   "blended": true,
-   "edge": 0.0424,
-   "edgeSide": "away",
-   "isValue": true,
-   "spreadHome": -1.5,
-   "atsLean": "away",
-   "homeScore": 3,
-   "awayScore": 9,
-   "winner": "away",
-   "suHit": true,
-   "atsHit": true,
-   "valueHit": true
-  },
-  "mlb:401908016": {
-   "lg": "mlb",
-   "date": "2026-10-07",
-   "start": "2026-10-07T22:00Z",
-   "away": "LAD",
-   "home": "ATL",
-   "graded": true,
-   "pHome": 0.472,
-   "predMargin": -0.316,
-   "pickSU": "away",
-   "blended": true,
-   "edge": 0.0233,
-   "edgeSide": "home",
-   "isValue": false,
-   "spreadHome": 1.5,
-   "atsLean": "home",
-   "homeScore": 1,
-   "awayScore": 4,
-   "winner": "away",
-   "suHit": true,
-   "atsHit": false,
-   "valueHit": null
-  },
-  "nba:401914102": {
-   "lg": "nba",
-   "date": "2026-10-06",
-   "start": "2026-10-06T00:00Z",
-   "away": "MIN",
-   "home": "MIL",
-   "graded": true,
-   "pHome": 0.5825,
-   "predMargin": 2.5,
-   "pickSU": "home",
-   "blended": false,
-   "edge": null,
-   "edgeSide": null,
-   "isValue": false,
-   "spreadHome": null,
-   "atsLean": null,
-   "homeScore": 97,
-   "awayScore": 116,
-   "winner": "away",
-   "suHit": false,
-   "atsHit": null,
-   "valueHit": null
-  },
-  "nba:401898716": {
-   "lg": "nba",
-   "date": "2026-10-06",
-   "start": "2026-10-06T02:00Z",
-   "away": "LAL",
-   "home": "SAC",
-   "graded": true,
-   "pHome": 0.5825,
-   "predMargin": 2.5,
-   "pickSU": "home",
-   "blended": false,
-   "edge": null,
-   "edgeSide": null,
-   "isValue": false,
-   "spreadHome": null,
-   "atsLean": null,
-   "homeScore": 103,
-   "awayScore": 127,
-   "winner": "away",
-   "suHit": false,
-   "atsHit": null,
-   "valueHit": null
-  },
-  "mlb:401907986": {
-   "lg": "mlb",
-   "date": "2026-10-06",
-   "start": "2026-10-06T00:00Z",
-   "away": "NYY",
-   "home": "TB",
-   "graded": true,
-   "pHome": 0.4502,
-   "predMargin": -0.563,
-   "pickSU": "away",
-   "blended": true,
-   "edge": 0.0114,
-   "edgeSide": "away",
-   "isValue": false,
-   "spreadHome": 1.5,
-   "atsLean": "home",
-   "homeScore": 5,
-   "awayScore": 2,
-   "winner": "home",
-   "suHit": false,
-   "atsHit": true,
-   "valueHit": null
-  },
-  "nba:401901820": {
-   "lg": "nba",
-   "date": "2026-10-06",
-   "start": "2026-10-06T23:00Z",
-   "away": "BKN",
-   "home": "CHA",
-   "graded": true,
-   "pHome": 0.5825,
-   "predMargin": 2.5,
-   "pickSU": "home",
-   "blended": false,
-   "edge": null,
-   "edgeSide": null,
-   "isValue": false,
-   "spreadHome": null,
-   "atsLean": null,
-   "homeScore": 90,
-   "awayScore": 124,
-   "winner": "away",
-   "suHit": false,
-   "atsHit": null,
-   "valueHit": null
-  },
-  "mlb:401908015": {
-   "lg": "mlb",
-   "date": "2026-10-06",
-   "start": "2026-10-06T22:00Z",
-   "away": "LAD",
-   "home": "ATL",
-   "graded": true,
-   "pHome": 0.5092,
-   "predMargin": 0.104,
-   "pickSU": "home",
-   "blended": true,
-   "edge": 0.0094,
-   "edgeSide": "home",
-   "isValue": false,
-   "spreadHome": 1.5,
-   "atsLean": "home",
-   "homeScore": 1,
-   "awayScore": 3,
-   "winner": "away",
-   "suHit": false,
-   "atsHit": false,
-   "valueHit": null
-  },
-  "mlb:401908014": {
-   "lg": "mlb",
-   "date": "2026-10-05",
-   "start": "2026-10-05T00:00Z",
-   "away": "ATL",
-   "home": "LAD",
-   "graded": true,
-   "pHome": 0.5638,
-   "predMargin": 0.723,
-   "pickSU": "home",
-   "blended": true,
-   "edge": 0.0104,
-   "edgeSide": "away",
-   "isValue": false,
-   "spreadHome": -1.5,
-   "atsLean": "away",
-   "homeScore": 2,
-   "awayScore": 3,
-   "winner": "away",
-   "suHit": false,
-   "atsHit": true,
-   "valueHit": null
-  },
-  "nba:401898388": {
-   "lg": "nba",
-   "date": "2026-10-05",
-   "start": "2026-10-05T23:00Z",
-   "away": "MEM",
-   "home": "ATL",
-   "graded": true,
-   "pHome": 0.5825,
-   "predMargin": 2.5,
-   "pickSU": "home",
-   "blended": false,
-   "edge": null,
-   "edgeSide": null,
-   "isValue": false,
-   "spreadHome": null,
-   "atsLean": null,
-   "homeScore": 123,
-   "awayScore": 132,
-   "winner": "away",
-   "suHit": false,
-   "atsHit": null,
-   "valueHit": null
-  },
-  "nba:401908947": {
-   "lg": "nba",
-   "date": "2026-10-05",
-   "start": "2026-10-05T23:00Z",
-   "away": "PHX",
-   "home": "DET",
-   "graded": true,
-   "pHome": 0.5825,
-   "predMargin": 2.5,
-   "pickSU": "home",
-   "blended": false,
-   "edge": null,
-   "edgeSide": null,
-   "isValue": false,
-   "spreadHome": null,
-   "atsLean": null,
-   "homeScore": 109,
-   "awayScore": 107,
-   "winner": "home",
-   "suHit": true,
-   "atsHit": null,
-   "valueHit": null
-  },
-  "nba:401914101": {
-   "lg": "nba",
-   "date": "2026-10-05",
-   "start": "2026-10-05T23:00Z",
-   "away": "NY",
-   "home": "PHI",
-   "graded": true,
-   "pHome": 0.5544,
-   "predMargin": 1.643,
-   "pickSU": "home",
-   "blended": true,
-   "edge": 0.007,
-   "edgeSide": "home",
-   "isValue": false,
-   "spreadHome": -1.5,
-   "atsLean": "home",
-   "homeScore": 120,
-   "awayScore": 97,
-   "winner": "home",
-   "suHit": true,
-   "atsHit": true,
-   "valueHit": null
-  },
-  "mlb:401907991": {
-   "lg": "mlb",
-   "date": "2026-10-05",
-   "start": "2026-10-05T21:00Z",
-   "away": "CHW",
-   "home": "CLE",
-   "graded": true,
-   "pHome": 0.5473,
-   "predMargin": 0.534,
-   "pickSU": "home",
-   "blended": true,
-   "edge": 0.0357,
-   "edgeSide": "away",
-   "isValue": false,
-   "spreadHome": -1.5,
-   "atsLean": "away",
-   "homeScore": 3,
-   "awayScore": 4,
-   "winner": "away",
-   "suHit": false,
-   "atsHit": true,
-   "valueHit": null
-  },
-  "mlb:401908002": {
-   "lg": "mlb",
-   "date": "2026-10-04",
-   "start": "2026-10-04T00:30Z",
-   "away": "SD",
-   "home": "MIL",
-   "graded": true,
-   "pHome": 0.6169,
-   "predMargin": 1.338,
-   "pickSU": "home",
-   "blended": true,
-   "edge": 0.0236,
-   "edgeSide": "away",
-   "isValue": false,
-   "spreadHome": -1.5,
-   "atsLean": "away",
-   "homeScore": 3,
-   "awayScore": 2,
-   "winner": "home",
-   "suHit": true,
-   "atsHit": true,
-   "valueHit": null
-  },
-  "nba:401914127": {
-   "lg": "nba",
-   "date": "2026-10-04",
-   "start": "2026-10-04T23:00Z",
-   "away": "UTAH",
-   "home": "DEN",
-   "graded": true,
-   "pHome": 0.5825,
-   "predMargin": 2.5,
-   "pickSU": "home",
-   "blended": false,
-   "edge": null,
-   "edgeSide": null,
-   "isValue": false,
-   "spreadHome": null,
-   "atsLean": null,
-   "homeScore": 97,
-   "awayScore": 109,
-   "winner": "away",
-   "suHit": false,
-   "atsHit": null,
-   "valueHit": null
-  },
-  "nba:401918010": {
-   "lg": "nba",
-   "date": "2026-10-04",
-   "start": "2026-10-04T23:00Z",
-   "away": "GS",
-   "home": "LAC",
-   "graded": true,
-   "pHome": 0.5825,
-   "predMargin": 2.5,
-   "pickSU": "home",
-   "blended": false,
-   "edge": null,
-   "edgeSide": null,
-   "isValue": false,
-   "spreadHome": null,
-   "atsLean": null,
-   "homeScore": 104,
-   "awayScore": 101,
-   "winner": "home",
-   "suHit": true,
-   "atsHit": null,
-   "valueHit": null
-  },
-  "mlb:401908003": {
-   "lg": "mlb",
-   "date": "2026-10-04",
-   "start": "2026-10-04T20:00Z",
-   "away": "SD",
-   "home": "MIL",
-   "graded": true,
-   "pHome": 0.6001,
-   "predMargin": 1.141,
-   "pickSU": "home",
-   "blended": true,
-   "edge": 0.0487,
-   "edgeSide": "away",
-   "isValue": false,
-   "spreadHome": -1.5,
-   "atsLean": "away",
-   "homeScore": 4,
-   "awayScore": 3,
-   "winner": "home",
-   "suHit": true,
-   "atsHit": true,
    "valueHit": null
   }
  }
