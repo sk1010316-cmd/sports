@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T14:31+08:00",
+ "generated": "2026-12-10T18:15+08:00",
  "model": "power-rating+pitcher-v2",
  "nba": [
   {
@@ -42,23 +42,23 @@
     "CHA": []
    },
    "_odds": {
-    "home": 0.3558125857674965,
-    "away": 0.6441874142325034
+    "home": 0.3705744311804918,
+    "away": 0.6294255688195081
    },
    "market": {
-    "spreadHome": 5.1,
-    "total": 206.4,
-    "book": "國際均盤"
+    "spreadHome": 5.0,
+    "total": 208.0,
+    "book": "Pinnacle"
    },
    "pre": {
-    "pHome": 0.3908,
-    "predMargin": -3.326,
+    "pHome": 0.4026,
+    "predMargin": -2.959,
     "pickSU": "away",
     "blended": true,
-    "edge": 0.035,
+    "edge": 0.0321,
     "edgeSide": "home",
     "isValue": false,
-    "spreadHome": 5.1,
+    "spreadHome": 5.0,
     "atsLean": "home"
    }
   },
@@ -101,18 +101,25 @@
     "CHI": [],
     "ORL": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.7354596622889307,
+    "away": 0.26454033771106933
+   },
+   "market": {
+    "spreadHome": -8.0,
+    "total": 220.5,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.6056,
-    "predMargin": 3.214,
+    "pHome": 0.7095,
+    "predMargin": 6.623,
     "pickSU": "home",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "blended": true,
+    "edge": 0.026,
+    "edgeSide": "away",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": -8.0,
+    "atsLean": "away"
    }
   },
   {
@@ -155,20 +162,20 @@
     "WSH": []
    },
    "_odds": {
-    "home": 0.37528174305033807,
-    "away": 0.6247182569496619
+    "home": 0.3621282621889541,
+    "away": 0.637871737811046
    },
    "market": {
     "spreadHome": 4.5,
-    "total": 231.5,
-    "book": "國際均盤"
+    "total": 232.5,
+    "book": "Pinnacle"
    },
    "pre": {
-    "pHome": 0.4122,
-    "predMargin": -2.661,
+    "pHome": 0.4017,
+    "predMargin": -2.987,
     "pickSU": "away",
     "blended": true,
-    "edge": 0.037,
+    "edge": 0.0396,
     "edgeSide": "home",
     "isValue": false,
     "spreadHome": 4.5,
@@ -214,18 +221,25 @@
     "DET": [],
     "PHI": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.6486136046279674,
+    "away": 0.3513863953720327
+   },
+   "market": {
+    "spreadHome": -5.0,
+    "total": 214.0,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.5667,
-    "predMargin": 2.014,
+    "pHome": 0.6322,
+    "predMargin": 4.053,
     "pickSU": "home",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "blended": true,
+    "edge": 0.0164,
+    "edgeSide": "away",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": -5.0,
+    "atsLean": "away"
    }
   },
   {
@@ -268,23 +282,23 @@
     "BKN": []
    },
    "_odds": {
-    "home": 0.45440729483282677,
-    "away": 0.5455927051671733
+    "home": 0.5097898758357211,
+    "away": 0.4902101241642788
    },
    "market": {
-    "spreadHome": -1.5,
-    "total": null,
-    "book": "國際均盤"
+    "spreadHome": -1.0,
+    "total": 231.5,
+    "book": "Pinnacle"
    },
    "pre": {
-    "pHome": 0.4804,
-    "predMargin": -0.59,
-    "pickSU": "away",
+    "pHome": 0.5247,
+    "predMargin": 0.744,
+    "pickSU": "home",
     "blended": true,
-    "edge": 0.026,
+    "edge": 0.0149,
     "edgeSide": "home",
     "isValue": false,
-    "spreadHome": -1.5,
+    "spreadHome": -1.0,
     "atsLean": "away"
    }
   },
@@ -327,18 +341,25 @@
     "CLE": [],
     "MIA": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.531740837696335,
+    "away": 0.468259162303665
+   },
+   "market": {
+    "spreadHome": -2.0,
+    "total": 235.5,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.5862,
-    "predMargin": 2.614,
+    "pHome": 0.5426,
+    "predMargin": 1.285,
     "pickSU": "home",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "blended": true,
+    "edge": 0.0109,
+    "edgeSide": "home",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": -2.0,
+    "atsLean": "away"
    }
   },
   {
@@ -380,18 +401,25 @@
     "TOR": [],
     "MIL": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.30704697986577184,
+    "away": 0.6929530201342281
+   },
+   "market": {
+    "spreadHome": 6.5,
+    "total": 226.0,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.5327,
-    "predMargin": 0.986,
-    "pickSU": "home",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "pHome": 0.3522,
+    "predMargin": -4.553,
+    "pickSU": "away",
+    "blended": true,
+    "edge": 0.0451,
+    "edgeSide": "home",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": 6.5,
+    "atsLean": "home"
    }
   },
   {
@@ -433,18 +461,25 @@
     "POR": [],
     "DAL": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.5155925155925156,
+    "away": 0.4844074844074845
+   },
+   "market": {
+    "spreadHome": -1.0,
+    "total": 226.5,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.5535,
-    "predMargin": 1.614,
+    "pHome": 0.5232,
+    "predMargin": 0.697,
     "pickSU": "home",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "blended": true,
+    "edge": 0.0076,
+    "edgeSide": "home",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": -1.0,
+    "atsLean": "away"
    }
   },
   {
@@ -487,23 +522,23 @@
     "PHX": []
    },
    "_odds": {
-    "home": 0.4247322691452819,
-    "away": 0.5752677308547182
+    "home": 0.4181211784324626,
+    "away": 0.5818788215675375
    },
    "market": {
-    "spreadHome": 2.6,
-    "total": 222.2,
-    "book": "國際均盤"
+    "spreadHome": 3.0,
+    "total": 220.0,
+    "book": "Pinnacle"
    },
    "pre": {
-    "pHome": 0.453,
-    "predMargin": -1.416,
+    "pHome": 0.4477,
+    "predMargin": -1.577,
     "pickSU": "away",
     "blended": true,
-    "edge": 0.0283,
+    "edge": 0.0296,
     "edgeSide": "home",
     "isValue": false,
-    "spreadHome": 2.6,
+    "spreadHome": 3.0,
     "atsLean": "home"
    }
   },
@@ -546,18 +581,25 @@
     "DEN": [],
     "GS": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.48216630196936544,
+    "away": 0.5178336980306345
+   },
+   "market": {
+    "spreadHome": 1.5,
+    "total": 232.0,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.5807,
-    "predMargin": 2.443,
+    "pHome": 0.5019,
+    "predMargin": 0.056,
     "pickSU": "home",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "blended": true,
+    "edge": 0.0197,
+    "edgeSide": "home",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": 1.5,
+    "atsLean": "home"
    }
   },
   {
@@ -599,18 +641,25 @@
     "UTAH": [],
     "LAL": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.6767386091127099,
+    "away": 0.32326139088729006
+   },
+   "market": {
+    "spreadHome": -6.5,
+    "total": 223.5,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.6324,
-    "predMargin": 4.057,
+    "pHome": 0.6679,
+    "predMargin": 5.208,
     "pickSU": "home",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "blended": true,
+    "edge": 0.0089,
+    "edgeSide": "away",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": -6.5,
+    "atsLean": "away"
    }
   },
   {
@@ -652,18 +701,25 @@
     "MIN": [],
     "SAC": []
    },
-   "_odds": null,
-   "market": null,
+   "_odds": {
+    "home": 0.23083515113742603,
+    "away": 0.7691648488625741
+   },
+   "market": {
+    "spreadHome": 9.5,
+    "total": 217.0,
+    "book": "Pinnacle"
+   },
    "pre": {
-    "pHome": 0.4772,
-    "predMargin": -0.686,
+    "pHome": 0.2801,
+    "predMargin": -6.99,
     "pickSU": "away",
-    "blended": false,
-    "edge": null,
-    "edgeSide": null,
+    "blended": true,
+    "edge": 0.0493,
+    "edgeSide": "home",
     "isValue": false,
-    "spreadHome": null,
-    "atsLean": null
+    "spreadHome": 9.5,
+    "atsLean": "home"
    }
   },
   {
@@ -718,20 +774,80 @@
     "spreadHome": null,
     "atsLean": null
    }
+  },
+  {
+   "id": "401909456",
+   "state": "pre",
+   "date": "2026-12-12",
+   "start": "2026-12-12T01:00Z",
+   "away": {
+    "abbr": "SA",
+    "nick": "Spurs",
+    "name": "San Antonio Spurs",
+    "pitcher": null
+   },
+   "home": {
+    "abbr": "BOS",
+    "nick": "Celtics",
+    "name": "Boston Celtics",
+    "pitcher": null
+   },
+   "_s": {
+    "a": {
+     "margin": 10.6,
+     "pf": 117.44,
+     "pa": 106.76,
+     "gp": 1,
+     "w": 20,
+     "l": 5
+    },
+    "h": {
+     "margin": 8.6,
+     "pf": 111.29,
+     "pa": 102.71,
+     "gp": 1,
+     "w": 16,
+     "l": 8
+    }
+   },
+   "inj": {
+    "SA": [],
+    "BOS": []
+   },
+   "_odds": {
+    "home": 0.4258675078864353,
+    "away": 0.5741324921135647
+   },
+   "market": {
+    "spreadHome": 2.5,
+    "total": 211.9,
+    "book": "國際均盤"
+   },
+   "pre": {
+    "pHome": 0.4553,
+    "predMargin": -1.346,
+    "pickSU": "away",
+    "blended": true,
+    "edge": 0.0295,
+    "edgeSide": "home",
+    "isValue": false,
+    "spreadHome": 2.5,
+    "atsLean": "home"
+   }
   }
  ],
  "mlb": [],
  "stats": {
   "su": [
    229,
-   144
+   143
   ],
   "value": [
    0,
    3
   ],
   "ats": [
-   102,
+   101,
    103
   ]
  },
@@ -1938,6 +2054,23 @@
   }
  ],
  "_history": {
+  "nba:401909456": {
+   "lg": "nba",
+   "date": "2026-12-12",
+   "start": "2026-12-12T01:00Z",
+   "away": "SA",
+   "home": "BOS",
+   "graded": false,
+   "pHome": 0.4553,
+   "predMargin": -1.346,
+   "pickSU": "away",
+   "blended": true,
+   "edge": 0.0295,
+   "edgeSide": "home",
+   "isValue": false,
+   "spreadHome": 2.5,
+   "atsLean": "home"
+  },
   "nba:401937107": {
    "lg": "nba",
    "date": "2026-12-11",
@@ -10951,29 +11084,6 @@
    "winner": "home",
    "suHit": true,
    "atsHit": null,
-   "valueHit": null
-  },
-  "mlb:401908030": {
-   "lg": "mlb",
-   "date": "2026-10-12",
-   "start": "2026-10-12T00:00Z",
-   "away": "LAD",
-   "home": "MIL",
-   "graded": true,
-   "pHome": 0.4802,
-   "predMargin": -0.223,
-   "pickSU": "away",
-   "blended": true,
-   "edge": 0.0217,
-   "edgeSide": "away",
-   "isValue": false,
-   "spreadHome": -1.5,
-   "atsLean": "away",
-   "homeScore": 2,
-   "awayScore": 1,
-   "winner": "home",
-   "suHit": false,
-   "atsHit": true,
    "valueHit": null
   }
  }
